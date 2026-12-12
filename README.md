@@ -1,6 +1,6 @@
 # Chaîne de mesure d'une flèche par jauge de contrainte
 
-> Projet tutoré (SAÉ 2.03) – BUT Mesures Physiques, IUT de Bordeaux – soutenance du 26 mai 2025
+> Projet tutoré (SAÉ 2.03) – BUT1 Mesures Physiques, IUT de Bordeaux – soutenance du 26 mai 2025
 
 Conception, réglage et analyse d'une chaîne de mesure complète : une lame d'aluminium se fléchit, une jauge de contrainte convertit la déformation en variation de résistance, un pont de Wheatstone puis un amplificateur d'instrumentation la transforment en tension, et une carte Arduino affiche la flèche sur un écran OLED.
 
